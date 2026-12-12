@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Contact Nexora Digital for professional website development services in Zambia.">
+
+    <title>Contact Us | Nexora Digital</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container navbar">
+
+            <a href="index.html" class="logo">
+    <img
+        src="assets/images/nexora-logo.png"
+        alt="Nexora Digital"
+        class="logo-image"
+    >
+</a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+
+                <button id="themeToggle"
+                    class="theme-toggle"
+                    aria-label="Switch to dark theme">
+                    ☾
+                </button>
+
+                <button id="menuToggle"
+                    class="menu-toggle"
+                    aria-label="Open navigation"
+                    aria-expanded="false">
+                    ☰
+                </button>
+
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- CONTACT HERO -->
+        <section class="page-hero">
+            <div class="container">
+
+                <span class="section-label">
+                    GET IN TOUCH
+                </span>
+
+                <h1>Let's Talk About Your Next Project.</h1>
+
+                <p>
+                    Have an idea, a business or an organisation
+                    that needs a website? Tell us about it.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section class="contact-section">
+
+            <div class="container contact-grid">
+
+                <!-- CONTACT INFORMATION -->
+                <div class="contact-information">
+
+                    <span class="section-label">
+                        CONTACT NEXORA
+                    </span>
+
+                    <h2>Let's Build Something Great Together.</h2>
+
+                    <p>
+                        We welcome enquiries about website
+                        development, redesigns and digital
+                        solutions.
+                    </p>
+
+                    <div class="contact-detail">
+
+                        <div class="contact-detail-icon">01</div>
+
+                        <div>
+                            <h3>Our Services</h3>
+                            <p>Website Design & Development</p>
+                        </div>
+
+                    </div>
+
+                    <div class="contact-detail">
+
+                        <div class="contact-detail-icon">02</div>
+
+                        <div>
+                            <h3>Our Location</h3>
+                            <p>Zambia</p>
+                        </div>
+
+                    </div>
+
+                    <div class="contact-detail">
+
+                        <div class="contact-detail-icon">03</div>
+
+                        <div>
+                            <h3>Business Enquiries</h3>
+                            <p>Project discussions and quotations</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONTACT FORM -->
+                <div class="contact-form-container">
+
+                    <h2>Send Us a Message</h2>
+
+                    <p class="form-description">
+                        Complete the form below to tell us
+                        about your project.
+                    </p>
+
+                    <form id="contactForm">
+
+                        <div class="form-group">
+
+                            <label for="fullName">
+                                Your Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="fullName"
+                                name="fullName"
+                                placeholder="Enter your name"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="email">
+                                Email Address
+                            </label>
+
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="example@email.com"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="service">
+                                Service Required
+                            </label>
+
+                            <select id="service" name="service" required>
+
+                                <option value="">
+                                    Select a service
+                                </option>
+
+                                <option value="Business Website">
+                                    Business Website
+                                </option>
+
+                                <option value="E-commerce Website">
+                                    E-commerce Website
+                                </option>
+
+                                <option value="School Website">
+                                    School Website
+                                </option>
+
+                                <option value="Portfolio Website">
+                                    Portfolio Website
+                                </option>
+
+                                <option value="Website Redesign">
+                                    Website Redesign
+                                </option>
+
+                                <option value="Website Maintenance">
+                                    Website Maintenance
+                                </option>
+
+                                <option value="Other">
+                                    Other
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="message">
+                                Tell Us About Your Project
+                            </label>
+
+                            <textarea
+                                id="message"
+                                name="message"
+                                rows="5"
+                                placeholder="Describe your website idea..."
+                                required
+                            ></textarea>
+
+                        </div>
+
+
+                        <button type="submit"
+                            class="btn btn-primary contact-submit">
+                            Submit Enquiry
+                        </button>
+
+                        <div id="formFeedback"
+                          class="form-feedback"
+                          role="status"
+                          aria-live="polite">
+                         </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-content">
+
+            <p>
+                © <span id="currentYear"></span>
+                Nexora Digital. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
